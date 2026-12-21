@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars (gitignored; OpenTofu reads that name) and fill in.
+account_id = "123456789012"
+region     = "us-east-2"
+
+# Two decimals (about 1 km) is plenty for weather.
+latitude  = 40.00
+longitude = -75.00
+
+# Shelly app: User settings > Authorization cloud key (shows the server too).
+shelly_host = "shelly-123-eu.shelly.cloud"
+# Shelly app: device > Settings > Device Information > Device Id.
+shelly_device_id = "0123456789ab"
